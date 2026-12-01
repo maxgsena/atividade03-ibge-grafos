@@ -1,0 +1,22 @@
+Rota aproximada (vizinho mais próximo + 2-opt; não garante ótimo global):
+Acari -> Bodó: 56.67 km
+Bodó -> Barcelona: 56.22 km
+Barcelona -> Brejinho: 65.52 km
+Brejinho -> Baía Formosa: 43.86 km
+Baía Formosa -> Arez: 30.33 km
+Arez -> Bom Jesus: 47.92 km
+Bom Jesus -> Bento Fernandes: 42.94 km
+Bento Fernandes -> Angicos: 80.82 km
+Angicos -> Afonso Bezerra: 22.97 km
+Afonso Bezerra -> Alto do Rodrigues: 16.26 km
+Alto do Rodrigues -> Assú: 44.81 km
+Assú -> Areia Branca: 63.45 km
+Areia Branca -> Baraúna: 69.37 km
+Baraúna -> Apodi: 66.29 km
+Apodi -> Água Nova: 81.40 km
+Água Nova -> Alexandria: 40.48 km
+Alexandria -> Antônio Martins: 18.38 km
+Antônio Martins -> Almino Afonso: 19.93 km
+Almino Afonso -> Acari: 126.18 km
+Total: 993.81 km
+Dados do percurso salvos em rota_tsp.csv

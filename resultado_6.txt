@@ -1,0 +1,20 @@
+Menor rota (391.06 km):
+Pau dos Ferros -> Antônio Martins: 29.05 km
+Antônio Martins -> Catolé do Rocha: 26.66 km
+Catolé do Rocha -> São Bento: 28.82 km
+São Bento -> Serra Negra do Norte: 19.25 km
+Serra Negra do Norte -> São João do Sabugi: 23.29 km
+São João do Sabugi -> Várzea: 17.51 km
+Várzea -> São José do Sabugi: 26.13 km
+São José do Sabugi -> Equador: 18.73 km
+Equador -> São Vicente do Seridó: 23.95 km
+São Vicente do Seridó -> Olivedos: 22.60 km
+Olivedos -> Pocinhos: 19.96 km
+Pocinhos -> Montadas: 17.46 km
+Montadas -> Matinhas: 19.11 km
+Matinhas -> Juarez Távora: 22.08 km
+Juarez Távora -> Gurinhém: 14.16 km
+Gurinhém -> Riachão do Poço: 16.47 km
+Riachão do Poço -> Cruz do Espírito Santo: 20.12 km
+Cruz do Espírito Santo -> João Pessoa: 25.69 km
+Total: 391.06 km

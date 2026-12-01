@@ -2,7 +2,7 @@
 
 **Integrantes:** Maximilyano Gois Sena; José Augusto de Souza Costa; João Vitor Ribeiro Pacó.  
 **Turma:** PET2037 - LABORATÓRIO DE ALGORITMOS E ESTRUTURA DE DADOS II - T01  
-**Repositório:** [link do repositório GitHub a preencher após a criação]  
+**Repositório:** https://github.com/maxgsena/atividade03-ibge-grafos
 **Data das consultas:** 01/12/2026
 
 ## Método comum

@@ -1,0 +1,225 @@
+Grafo não direcionado: Pau dos Ferros + 223 municípios da Paraíba; arestas de até 50 km; peso Haversine.
+Água Branca (2500106): 164.68 km | Pau dos Ferros -> Bom Sucesso -> Pombal -> Emas -> Água Branca
+Aguiar (2500205): 121.07 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> Aguiar
+Alagoa Grande (2500304): 316.14 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Esperança -> Alagoa Grande
+Alagoa Nova (2500403): 298.41 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Areial -> Alagoa Nova
+Alagoinha (2500502): 324.22 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Remígio -> Alagoinha
+Alcantil (2500536): 295.59 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Taperoá -> São João do Cariri -> Riacho de Santo Antônio -> Alcantil
+Algodão de Jandaíra (2500577): 276.95 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Cubati -> Algodão de Jandaíra
+Alhandra (2500601): 392.81 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Massaranduba -> São José dos Ramos -> Alhandra
+São João do Rio do Peixe (2500700): 111.93 km | Pau dos Ferros -> Bom Sucesso -> Santa Cruz -> São João do Rio do Peixe
+Amparo (2500734): 204.77 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso -> Malta -> São José do Bonfim -> Teixeira -> Amparo
+Aparecida (2500775): 84.87 km | Pau dos Ferros -> Bom Sucesso -> Aparecida
+Araçagi (2500809): 341.05 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Serraria -> Araçagi
+Arara (2500908): 301.23 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Arara
+Araruna (2501005): 302.42 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Nova Palmeira -> Cuité -> Araruna
+Areia (2501104): 305.39 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Remígio -> Areia
+Areia de Baraúnas (2501153): 173.97 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Areia de Baraúnas
+Areial (2501203): 280.15 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Areial
+Aroeiras (2501302): 319.42 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Salgadinho -> Gurjão -> Caturité -> Aroeiras
+Assunção (2501351): 195.52 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Assunção
+Baía da Traição (2501401): 382.68 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Solânea -> Duas Estradas -> Baía da Traição
+Bananeiras (2501500): 315.01 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Solânea -> Bananeiras
+Baraúna (2501534): 244.77 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Nova Palmeira -> Baraúna
+Barra de Santana (2501575): 294.14 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Salgadinho -> Gurjão -> Boqueirão -> Barra de Santana
+Barra de Santa Rosa (2501609): 261.20 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa
+Barra de São Miguel (2501708): 272.51 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Taperoá -> Parari -> São Domingos do Cariri -> Barra de São Miguel
+Bayeux (2501807): 391.98 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Esperança -> Alagoa Grande -> Caldas Brandão -> Bayeux
+Belém (2501906): 327.06 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Solânea -> Belém
+Belém do Brejo do Cruz (2502003): 104.87 km | Pau dos Ferros -> Brejo dos Santos -> Catolé do Rocha -> Belém do Brejo do Cruz
+Bernardino Batista (2502052): 116.65 km | Pau dos Ferros -> Bom Sucesso -> Uiraúna -> Bernardino Batista
+Boa Ventura (2502102): 156.99 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> Igaracy -> Boa Ventura
+Boa Vista (2502151): 255.92 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Juazeirinho -> Boa Vista
+Bom Jesus (2502201): 132.13 km | Pau dos Ferros -> Bom Sucesso -> Santa Cruz -> São João do Rio do Peixe -> Bom Jesus
+Bom Sucesso (2502300): 47.74 km | Pau dos Ferros -> Bom Sucesso
+Bonito de Santa Fé (2502409): 157.17 km | Pau dos Ferros -> Bom Sucesso -> São Francisco -> Nazarezinho -> Bonito de Santa Fé
+Boqueirão (2502508): 274.77 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Salgadinho -> Gurjão -> Boqueirão
+Igaracy (2502607): 127.25 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> Igaracy
+Borborema (2502706): 315.62 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Casserengue -> Borborema
+Brejo do Cruz (2502805): 89.16 km | Pau dos Ferros -> Brejo dos Santos -> Brejo do Cruz
+Brejo dos Santos (2502904): 46.21 km | Pau dos Ferros -> Brejo dos Santos
+Caaporã (2503001): 398.93 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Riachão do Bacamarte -> Itabaiana -> Caaporã
+Cabaceiras (2503100): 257.08 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Salgadinho -> Santo André -> Cabaceiras
+Cabedelo (2503209): 398.82 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Esperança -> Alagoa Grande -> Sapé -> Cabedelo
+Cachoeira dos Índios (2503308): 146.49 km | Pau dos Ferros -> Bom Sucesso -> Santa Cruz -> São João do Rio do Peixe -> Cachoeira dos Índios
+Cacimba de Areia (2503407): 160.41 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso -> Vista Serrana -> Patos -> Cacimba de Areia
+Cacimba de Dentro (2503506): 293.90 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Sossêgo -> Cacimba de Dentro
+Cacimbas (2503555): 170.90 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso -> Vista Serrana -> Patos -> Cacimbas
+Caiçara (2503605): 336.72 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Sossêgo -> Cacimba de Dentro -> Caiçara
+Cajazeiras (2503704): 130.19 km | Pau dos Ferros -> Bom Sucesso -> Sousa -> Cajazeiras
+Cajazeirinhas (2503753): 102.57 km | Pau dos Ferros -> Bom Sucesso -> Pombal -> Cajazeirinhas
+Caldas Brandão (2503803): 346.69 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Esperança -> Alagoa Grande -> Caldas Brandão
+Camalaú (2503902): 253.51 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso -> Malta -> São José do Bonfim -> Teixeira -> Amparo -> Camalaú
+Campina Grande (2504009): 289.52 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Juazeirinho -> Boa Vista -> Campina Grande
+Capim (2504033): 363.31 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Serraria -> Araçagi -> Capim
+Caraúbas (2504074): 261.38 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Livramento -> Coxixola -> Caraúbas
+Carrapateira (2504108): 125.71 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> Carrapateira
+Casserengue (2504157): 286.30 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Casserengue
+Catingueira (2504207): 132.31 km | Pau dos Ferros -> Bom Sucesso -> Lagoa -> São Bentinho -> Catingueira
+Catolé do Rocha (2504306): 63.77 km | Pau dos Ferros -> Brejo dos Santos -> Catolé do Rocha
+Caturité (2504355): 277.83 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Salgadinho -> Gurjão -> Caturité
+Conceição (2504405): 182.66 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> São José da Lagoa Tapada -> São José de Caiana -> Conceição
+Condado (2504504): 105.49 km | Pau dos Ferros -> Bom Sucesso -> Lagoa -> Condado
+Conde (2504603): 400.21 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Massaranduba -> São José dos Ramos -> São Miguel de Taipu -> Conde
+Congo (2504702): 254.77 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso -> Vista Serrana -> Patos -> Desterro -> Sumé -> Congo
+Coremas (2504801): 112.48 km | Pau dos Ferros -> Bom Sucesso -> São Domingos -> Coremas
+Coxixola (2504850): 241.55 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Livramento -> Coxixola
+Cruz do Espírito Santo (2504900): 370.93 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Esperança -> Alagoa Grande -> Caldas Brandão -> Cruz do Espírito Santo
+Cubati (2505006): 235.50 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Cubati
+Cuité (2505105): 269.15 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Nova Palmeira -> Cuité
+Cuitegi (2505204): 324.96 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Arara -> Cuitegi
+Cuité de Mamanguape (2505238): 355.09 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Serraria -> Cuité de Mamanguape
+Curral de Cima (2505279): 348.14 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Solânea -> Curral de Cima
+Curral Velho (2505303): 169.35 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> Igaracy -> Curral Velho
+Damião (2505352): 279.31 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Sossêgo -> Damião
+Desterro (2505402): 178.37 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso -> Vista Serrana -> Patos -> Desterro
+Vista Serrana (2505501): 97.58 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso -> Vista Serrana
+Diamante (2505600): 163.70 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> Aguiar -> Diamante
+Dona Inês (2505709): 310.60 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Sossêgo -> Cacimba de Dentro -> Dona Inês
+Duas Estradas (2505808): 337.38 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Solânea -> Duas Estradas
+Emas (2505907): 119.57 km | Pau dos Ferros -> Bom Sucesso -> Pombal -> Emas
+Esperança (2506004): 285.44 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Esperança
+Fagundes (2506103): 308.53 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Juazeirinho -> Boa Vista -> Queimadas -> Fagundes
+Frei Martinho (2506202): 256.01 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Nova Palmeira -> Frei Martinho
+Gado Bravo (2506251): 311.17 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Salgadinho -> Gurjão -> Caturité -> Gado Bravo
+Guarabira (2506301): 331.33 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Serraria -> Guarabira
+Gurinhém (2506400): 335.23 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Areial -> Alagoa Nova -> Gurinhém
+Gurjão (2506509): 230.38 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Salgadinho -> Gurjão
+Ibiara (2506608): 174.18 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> São José da Lagoa Tapada -> São José de Caiana -> Ibiara
+Imaculada (2506707): 160.02 km | Pau dos Ferros -> Bom Sucesso -> Lagoa -> São Bentinho -> Catingueira -> Imaculada
+Ingá (2506806): 316.93 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Ingá
+Itabaiana (2506905): 349.10 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Riachão do Bacamarte -> Itabaiana
+Itaporanga (2507002): 141.26 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> Igaracy -> Itaporanga
+Itapororoca (2507101): 352.24 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Casserengue -> Borborema -> Itapororoca
+Itatuba (2507200): 322.42 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Juazeirinho -> Boa Vista -> Queimadas -> Itatuba
+Jacaraú (2507309): 353.22 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Sossêgo -> Cacimba de Dentro -> Dona Inês -> Jacaraú
+Jericó (2507408): 61.34 km | Pau dos Ferros -> Brejo dos Santos -> Jericó
+João Pessoa (2507507): 396.61 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Esperança -> Alagoa Grande -> Caldas Brandão -> João Pessoa
+Juarez Távora (2507606): 321.36 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Juarez Távora
+Juazeirinho (2507705): 209.68 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Juazeirinho
+Junco do Seridó (2507804): 187.78 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó
+Juripiranga (2507903): 363.73 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Riachão do Bacamarte -> Mogeiro -> Juripiranga
+Juru (2508000): 164.89 km | Pau dos Ferros -> Bom Sucesso -> São Domingos -> Piancó -> Juru
+Lagoa (2508109): 61.52 km | Pau dos Ferros -> Bom Sucesso -> Lagoa
+Lagoa de Dentro (2508208): 340.44 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Solânea -> Lagoa de Dentro
+Lagoa Seca (2508307): 289.48 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Lagoa Seca
+Lastro (2508406): 75.85 km | Pau dos Ferros -> Bom Sucesso -> Lastro
+Livramento (2508505): 194.40 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Livramento
+Logradouro (2508554): 335.97 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Sossêgo -> Cacimba de Dentro -> Logradouro
+Lucena (2508604): 389.48 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Serraria -> Araçagi -> Lucena
+Mãe d'Água (2508703): 149.30 km | Pau dos Ferros -> Bom Sucesso -> Lagoa -> São Bentinho -> Mãe d'Água
+Malta (2508802): 113.13 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso -> Malta
+Mamanguape (2508901): 363.05 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Solânea -> Duas Estradas -> Mamanguape
+Manaíra (2509008): 187.81 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> Igaracy -> Boa Ventura -> Manaíra
+Marcação (2509057): 379.57 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Solânea -> Sertãozinho -> Marcação
+Mari (2509107): 347.72 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Esperança -> Alagoa Grande -> Mari
+Marizópolis (2509156): 105.90 km | Pau dos Ferros -> Bom Sucesso -> Sousa -> Marizópolis
+Massaranduba (2509206): 301.11 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Massaranduba
+Mataraca (2509305): 377.85 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Sossêgo -> Cacimba de Dentro -> Caiçara -> Mataraca
+Matinhas (2509339): 299.55 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Montadas -> Matinhas
+Mato Grosso (2509370): 67.89 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso
+Maturéia (2509396): 160.20 km | Pau dos Ferros -> Bom Sucesso -> Lagoa -> Condado -> Santa Teresinha -> Maturéia
+Mogeiro (2509404): 333.84 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Riachão do Bacamarte -> Mogeiro
+Montadas (2509503): 280.44 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Montadas
+Monte Horebe (2509602): 151.82 km | Pau dos Ferros -> Bom Sucesso -> São Francisco -> Nazarezinho -> Monte Horebe
+Monteiro (2509701): 233.93 km | Pau dos Ferros -> Bom Sucesso -> Lagoa -> Condado -> Santa Teresinha -> Maturéia -> Ouro Velho -> Monteiro
+Mulungu (2509800): 337.00 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Remígio -> Areia -> Mulungu
+Natuba (2509909): 333.63 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Juazeirinho -> Boa Vista -> Queimadas -> Natuba
+Nazarezinho (2510006): 115.84 km | Pau dos Ferros -> Bom Sucesso -> São Francisco -> Nazarezinho
+Nova Floresta (2510105): 257.60 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Nova Palmeira -> Nova Floresta
+Nova Olinda (2510204): 157.64 km | Pau dos Ferros -> Bom Sucesso -> São Domingos -> Coremas -> Nova Olinda
+Nova Palmeira (2510303): 226.13 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Nova Palmeira
+Olho d'Água (2510402): 140.29 km | Pau dos Ferros -> Bom Sucesso -> Pombal -> Cajazeirinhas -> Olho d'Água
+Olivedos (2510501): 243.95 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos
+Ouro Velho (2510600): 202.68 km | Pau dos Ferros -> Bom Sucesso -> Lagoa -> Condado -> Santa Teresinha -> Maturéia -> Ouro Velho
+Parari (2510659): 214.51 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Taperoá -> Parari
+Passagem (2510709): 167.29 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Passagem
+Patos (2510808): 136.62 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso -> Vista Serrana -> Patos
+Paulista (2510907): 82.02 km | Pau dos Ferros -> Brejo dos Santos -> Paulista
+Pedra Branca (2511004): 160.04 km | Pau dos Ferros -> Bom Sucesso -> São Domingos -> Coremas -> Pedra Branca
+Pedra Lavrada (2511103): 226.13 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada
+Pedras de Fogo (2511202): 379.13 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Riachão do Bacamarte -> Mogeiro -> Pedras de Fogo
+Piancó (2511301): 128.29 km | Pau dos Ferros -> Bom Sucesso -> São Domingos -> Piancó
+Picuí (2511400): 247.83 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Nova Palmeira -> Picuí
+Pilar (2511509): 356.39 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Serra Redonda -> Pilar
+Pilões (2511608): 314.55 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Arara -> Pilões
+Pilõezinhos (2511707): 321.90 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Serraria -> Pilõezinhos
+Pirpirituba (2511806): 326.05 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Casserengue -> Pirpirituba
+Pitimbu (2511905): 404.65 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Riachão do Bacamarte -> Mogeiro -> Juripiranga -> Pitimbu
+Pocinhos (2512002): 263.55 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Pocinhos
+Poço Dantas (2512036): 116.21 km | Pau dos Ferros -> Bom Sucesso -> Uiraúna -> Poço Dantas
+Poço de José de Moura (2512077): 109.19 km | Pau dos Ferros -> Bom Sucesso -> Vieirópolis -> Poço de José de Moura
+Pombal (2512101): 87.72 km | Pau dos Ferros -> Bom Sucesso -> Pombal
+Prata (2512200): 213.72 km | Pau dos Ferros -> Bom Sucesso -> Lagoa -> Condado -> Santa Teresinha -> Maturéia -> Ouro Velho -> Prata
+Princesa Isabel (2512309): 178.24 km | Pau dos Ferros -> Bom Sucesso -> São Domingos -> Coremas -> Santana dos Garrotes -> Princesa Isabel
+Puxinanã (2512408): 277.76 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã
+Queimadas (2512507): 292.57 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Juazeirinho -> Boa Vista -> Queimadas
+Quixaba (2512606): 155.70 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba
+Remígio (2512705): 286.78 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Remígio
+Pedro Régis (2512721): 348.95 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Solânea -> Pedro Régis
+Riachão (2512747): 313.93 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Sossêgo -> Damião -> Riachão
+Riachão do Bacamarte (2512754): 312.48 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Riachão do Bacamarte
+Riachão do Poço (2512762): 351.70 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Areial -> Alagoa Nova -> Gurinhém -> Riachão do Poço
+Riacho de Santo Antônio (2512788): 285.79 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Taperoá -> São João do Cariri -> Riacho de Santo Antônio
+Riacho dos Cavalos (2512804): 73.71 km | Pau dos Ferros -> Brejo dos Santos -> Riacho dos Cavalos
+Rio Tinto (2512903): 378.85 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Solânea -> Sertãozinho -> Rio Tinto
+Salgadinho (2513000): 184.89 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Salgadinho
+Salgado de São Félix (2513109): 341.09 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Ingá -> Salgado de São Félix
+Santa Cecília (2513158): 309.25 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Taperoá -> São João do Cariri -> Riacho de Santo Antônio -> Santa Cecília
+Santa Cruz (2513208): 62.14 km | Pau dos Ferros -> Bom Sucesso -> Santa Cruz
+Santa Helena (2513307): 122.91 km | Pau dos Ferros -> Bom Sucesso -> Lastro -> Santa Helena
+Santa Inês (2513356): 198.84 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> São José da Lagoa Tapada -> São José de Caiana -> Conceição -> Santa Inês
+Santa Luzia (2513406): 171.73 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Santa Luzia
+Santana de Mangueira (2513505): 182.62 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> Igaracy -> Itaporanga -> Santana de Mangueira
+Santana dos Garrotes (2513604): 149.58 km | Pau dos Ferros -> Bom Sucesso -> São Domingos -> Coremas -> Santana dos Garrotes
+Joca Claudino (2513653): 108.00 km | Pau dos Ferros -> Bom Sucesso -> Uiraúna -> Joca Claudino
+Santa Rita (2513703): 382.04 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Esperança -> Alagoa Grande -> Sapé -> Santa Rita
+Santa Teresinha (2513802): 137.72 km | Pau dos Ferros -> Bom Sucesso -> Lagoa -> Condado -> Santa Teresinha
+Santo André (2513851): 212.23 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Salgadinho -> Santo André
+São Bento (2513901): 88.11 km | Pau dos Ferros -> Brejo dos Santos -> São Bento
+São Bentinho (2513927): 101.41 km | Pau dos Ferros -> Bom Sucesso -> Lagoa -> São Bentinho
+São Domingos do Cariri (2513943): 255.66 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Taperoá -> Parari -> São Domingos do Cariri
+São Domingos (2513968): 84.07 km | Pau dos Ferros -> Bom Sucesso -> São Domingos
+São Francisco (2513984): 68.43 km | Pau dos Ferros -> Bom Sucesso -> São Francisco
+São João do Cariri (2514008): 240.72 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Taperoá -> São João do Cariri
+São João do Tigre (2514107): 277.00 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso -> Malta -> São José do Bonfim -> Teixeira -> Amparo -> Camalaú -> São João do Tigre
+São José da Lagoa Tapada (2514206): 103.59 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> São José da Lagoa Tapada
+São José de Caiana (2514305): 144.66 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> São José da Lagoa Tapada -> São José de Caiana
+São José de Espinharas (2514404): 116.51 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas
+São José dos Ramos (2514453): 344.64 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Massaranduba -> São José dos Ramos
+São José de Piranhas (2514503): 139.21 km | Pau dos Ferros -> Bom Sucesso -> Sousa -> São José de Piranhas
+São José de Princesa (2514552): 185.72 km | Pau dos Ferros -> Bom Sucesso -> São Domingos -> Coremas -> Nova Olinda -> São José de Princesa
+São José do Bonfim (2514602): 149.76 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso -> Malta -> São José do Bonfim
+São José do Brejo do Cruz (2514651): 103.90 km | Pau dos Ferros -> Brejo dos Santos -> Catolé do Rocha -> São José do Brejo do Cruz
+São José do Sabugi (2514701): 178.99 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi
+São José dos Cordeiros (2514800): 207.71 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Livramento -> São José dos Cordeiros
+São Mamede (2514909): 151.47 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede
+São Miguel de Taipu (2515005): 363.70 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Massaranduba -> São José dos Ramos -> São Miguel de Taipu
+São Sebastião de Lagoa de Roça (2515104): 289.49 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Montadas -> São Sebastião de Lagoa de Roça
+São Sebastião do Umbuzeiro (2515203): 266.80 km | Pau dos Ferros -> Bom Sucesso -> Lagoa -> Condado -> Santa Teresinha -> Maturéia -> Ouro Velho -> Monteiro -> São Sebastião do Umbuzeiro
+Sapé (2515302): 360.11 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó -> Olivedos -> Esperança -> Alagoa Grande -> Sapé
+São Vicente do Seridó (2515401): 221.35 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> São Vicente do Seridó
+Serra Branca (2515500): 228.50 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Livramento -> Serra Branca
+Serra da Raiz (2515609): 330.39 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Solânea -> Serra da Raiz
+Serra Grande (2515708): 145.36 km | Pau dos Ferros -> Bom Sucesso -> Aparecida -> São José da Lagoa Tapada -> Serra Grande
+Serra Redonda (2515807): 311.85 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Serra Redonda
+Serraria (2515906): 310.96 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Serraria
+Sertãozinho (2515930): 333.66 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Solânea -> Sertãozinho
+Sobrado (2515971): 355.75 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade -> Puxinanã -> Juarez Távora -> Sobrado
+Solânea (2516003): 300.43 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Barra de Santa Rosa -> Solânea
+Soledade (2516102): 234.43 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Junco do Seridó -> Soledade
+Sossêgo (2516151): 249.90 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Sossêgo
+Sousa (2516201): 91.01 km | Pau dos Ferros -> Bom Sucesso -> Sousa
+Sumé (2516300): 221.40 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso -> Vista Serrana -> Patos -> Desterro -> Sumé
+Tacima (2516409): 324.10 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea -> São José do Sabugi -> Pedra Lavrada -> Sossêgo -> Cacimba de Dentro -> Tacima
+Taperoá (2516508): 192.12 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Quixaba -> Taperoá
+Tavares (2516607): 171.80 km | Pau dos Ferros -> Bom Sucesso -> São Domingos -> Piancó -> Tavares
+Teixeira (2516706): 164.07 km | Pau dos Ferros -> Brejo dos Santos -> Mato Grosso -> Malta -> São José do Bonfim -> Teixeira
+Tenório (2516755): 202.36 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Santa Luzia -> Tenório
+Triunfo (2516805): 118.50 km | Pau dos Ferros -> Bom Sucesso -> Vieirópolis -> Triunfo
+Uiraúna (2516904): 97.48 km | Pau dos Ferros -> Bom Sucesso -> Uiraúna
+Umbuzeiro (2517001): 324.13 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> São Mamede -> Salgadinho -> Gurjão -> Boqueirão -> Umbuzeiro
+Várzea (2517100): 152.86 km | Pau dos Ferros -> Brejo dos Santos -> Paulista -> São José de Espinharas -> Várzea
+Vieirópolis (2517209): 85.13 km | Pau dos Ferros -> Bom Sucesso -> Vieirópolis
+Zabelê (2517407): 255.32 km | Pau dos Ferros -> Bom Sucesso -> Lagoa -> Condado -> Santa Teresinha -> Maturéia -> Ouro Velho -> Monteiro -> Zabelê
+Municípios paraibanos alcançáveis a partir de Pau dos Ferros: 223 de 223.

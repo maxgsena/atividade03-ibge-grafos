@@ -113,9 +113,17 @@ A rota começa e termina em Acari e visita cada um dos 19 municípios uma vez. F
 
 **Distância total:** 993,81 km. O mapa interativo está em [rota_tsp.html](rota_tsp.html), com a sequência em [rota_tsp.csv](rota_tsp.csv). A linha mostra distâncias geográficas; uma rota no Google Maps usa estradas e terá outra distância.
 
+## Questão 9 — Municípios da Paraíba e coordenadas geográficas
+
+Foram listados os 223 municípios paraibanos, com código IBGE, nome, latitude e longitude. As coordenadas são os centros aproximados das caixas envolventes das malhas municipais do IBGE. A listagem completa está em [resultado_9.txt](resultado_9.txt).
+
+## Questão 10 — Grafo entre Pau dos Ferros e municípios da Paraíba
+
+O grafo contém somente Pau dos Ferros e os 223 municípios paraibanos. Cada par de vértices forma uma aresta não direcionada quando a distância Haversine é de até 50 km; o peso da aresta é essa distância. Dijkstra encontrou caminho de Pau dos Ferros para os 223 municípios da Paraíba. A distância acumulada até a cidade mais distante no caminho mínimo é 404,65 km, até Pitimbu. João Pessoa fica a 396,61 km pelo caminho mínimo neste grafo. A relação completa com o caminho mínimo até cada município está em [resultado_10.txt](resultado_10.txt).
+
 ## Arquivos de resultados
 
-As saídas completas de cada execução foram preservadas em `resultado_1.txt`, `resultado_2.txt`, `resultado_3.txt`, `resultado_5.txt`, `resultado_6.txt`, `resultado_7.txt` e `resultado_8.txt`. Preencher os nomes dos integrantes, turma e link do repositório antes da entrega.
+As saídas completas estão em `resultado_1.txt`, `resultado_2.txt`, `resultado_3.txt`, `resultado_5.txt`, `resultado_6.txt`, `resultado_7.txt`, `resultado_8.txt`, `resultado_9.txt` e `resultado_10.txt`. As questões 9 e 10 podem ser regeneradas com `python3 gerar_resultados_pb.py`, usando `coordenadas_municipios.csv`.
 
 ## Fontes de dados
 

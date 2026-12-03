@@ -1,6 +1,6 @@
 ﻿# Atividade 03 — Grafos e municípios IBGE
 
-Projeto em C com um comando por questão do enunciado. Os exercícios 1, 2, 3, 5, 6, 7 e 8 estão implementados; o README original pula a questão 4.
+Projeto em C com um comando por questão. O enunciado original pula a questão 4; foram acrescentadas as questões 9 e 10 para listar a Paraíba e analisar conexões com Pau dos Ferros.
 
 ## Compilar e executar (Linux)
 
@@ -15,6 +15,9 @@ make
 ./atividade03 6   # Dijkstra: Pau dos Ferros a João Pessoa, arestas de até 30 km
 ./atividade03 7   # maior grau por UF, limite de 15 km (consulta individual, pode demorar)
 ./atividade03 8   # TSP aproximado; grava rota_tsp.csv
+./atividade03 9   # todos os municípios da Paraíba com coordenadas
+./atividade03 10  # Dijkstra de Pau dos Ferros aos municípios da PB, arestas até 50 km
+python3 gerar_resultados_pb.py # gera resultado_9.txt e resultado_10.txt com as coordenadas em lote
 python3 gerar_mapa.py rota_tsp.csv
 python3 -m http.server 8000
 ```
@@ -26,6 +29,10 @@ Com o servidor local rodando, abra `http://localhost:8000/rota_tsp.html` no nave
 As questões 2 e 3 pedem coordenadas dos municípios de três UFs/RN; 5 e 6 consultam todos os municípios das UFs envolvidas; 7 consulta o país inteiro. Essas consultas em lote podem demorar e dependem da API. A rotina informa o progresso no terminal.
 
 A biblioteca retorna o centro aproximado da caixa envolvente do município. As distâncias são geográficas em grande círculo; não são distâncias por rodovia.
+
+O script `gerar_resultados_pb.py` usa `coordenadas_municipios.csv`, produzido pelo auxiliar em lote da questão 7, para gerar as listas completas das questões 9 e 10. Assim, as saídas não dependem de uma chamada HTTP individual para cada município.
+
+Na questão 10, o grafo contém Pau dos Ferros e todos os municípios paraibanos. Arestas não direcionadas são criadas entre qualquer par de vértices com distância Haversine de até 50 km; o peso da aresta é a distância calculada. Dijkstra mostra os municípios paraibanos alcançáveis e os caminhos de menor distância dentro desse conjunto de vértices.
 
 ## Algoritmos
 
